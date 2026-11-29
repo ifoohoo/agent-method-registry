@@ -1,6 +1,6 @@
 {
   "name": "agent-method-registry",
-  "version": "0.3.2",
+  "version": "0.3.3",
   "description": "Deterministic registry for agent method catalog resolution, provider verification, and CLI diagnostics",
   "keywords": [
     "agent-tools",

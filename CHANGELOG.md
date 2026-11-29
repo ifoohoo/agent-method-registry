@@ -1,5 +1,16 @@
 # Changelog
 
+## 0.3.3
+
+### Changed
+
+- Added workspace artifact workflow profile (`artifact-profiles/project.yaml` with starter templates and review checklists) and project method registry overlay (`agent-methods.yaml` binding `humanize-rewrite` / `shuorenhua` expression guidelines).
+- Updated release boundary policy (`forbiddenPaths` / `forbiddenPublicPaths`), refreshed `artifact-graph` traceability version locks, and recorded `0.3.3` test evidence and verification receipts.
+
+### Compatibility
+
+- No runtime code, schema, or CLI changes. The package root continues to expose the exact seven runtime functions plus `ERROR_CODES`.
+
 ## 0.3.2
 
 ### Changed
