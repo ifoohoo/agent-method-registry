@@ -9,7 +9,7 @@
 The package supports both protocol generations behind an invariant **7-function + `ERROR_CODES`** root API:
 
 - **v1 catalog & project overlay**: lightweight cross-plugin method registration (`catalog.yaml` / `catalog.json`), project-local additions, overrides, and tombstones (`agent-methods.yaml`), multi-dimensional filtering, `SKILL.md` realpath verification, and idempotent capability unbinding (`unbind`).
-- **v2 skill-family SPI & run-lock (available since `0.2.0`)**: contract-backed family runtime chain connecting Family APIs, implementation descriptors (`v2-implementation`), trusted host inventories (`v2-inventory`), capability projections (`v2-projection`), explicit project bindings (`v2-binding`), content-bound `Method Query` envelopes, and 16-field `RunMethodLock` re-verification (`v2-run-lock`).
+- **v2 skill-family SPI & run-lock (available since `0.2.0`)**: contract-backed family runtime chain connecting Family APIs, implementation descriptors (`v2-implementation`), trusted host inventories (`v2-inventory`), capability projections (`v2-projection`), explicit project bindings (`v2-binding`), content-bound `Method Query` envelopes, and 20-field `RunMethodLock` re-verification (`v2-run-lock`).
 
 ## Core guarantees
 

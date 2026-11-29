@@ -1,5 +1,16 @@
 # Changelog
 
+## 0.3.2
+
+### Changed
+
+- Reworked Chinese public documentation (`README.zh-CN.md`) for clearer, natural prose across v1/v2 protocol boundaries, six-state resolution rules, multi-host verification, and CLI write boundaries while preserving all API names, CLI flags, and exit-code contracts.
+- Aligned workspace and artifact documentation with the 10 canonical host identifiers (`codex`, `claude-code`, `antigravity`, `kimi`, `qoder`, `codebuddy`, `workbuddy`, `grok`, `cursor`, and `deepseek-harness` plus five compatible aliases) and the exact 20-field `RunMethodLock` / `verifyProvider` runtime signatures.
+
+### Compatibility
+
+- No runtime code or schema changes. The package root continues to expose the exact seven runtime functions plus `ERROR_CODES`.
+
 ## 0.3.1
 
 ### Added

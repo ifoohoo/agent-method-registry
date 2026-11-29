@@ -59,7 +59,7 @@ Installing a skill-family package adds an inventory candidate; it does not impli
 2. Normalize discovered host installations and compute the capability projection (`buildEffectiveIndex` with non-empty `inventoryEntries`).
 3. Create an explicit `v2-binding` document (`validateProjectOverlay`) when enabling a family or `mixSafe` service.
 4. Run `queryEffectiveIndex` with `purpose: 'recommendation'` for read-only discovery (`executable` flag) or `purpose: 'prepare'` with a content-bound `projectFactsEvidence` envelope to obtain a process-local `preparedQueryHandle`.
-5. Pass `preparedQueryHandle` and exact `serviceIdentity` to `resolveEntry` to mint a 16-field `runMethodLock`, then re-verify the filesystem via `verifyProvider` immediately before execution.
+5. Pass `preparedQueryHandle` and exact `serviceIdentity` to `resolveEntry` to mint a 20-field `runMethodLock`, then re-verify the filesystem via `verifyProvider({ host, runLock: { ...runMethodLock, inventoryEntry } })` immediately before execution.
 
 For v1-to-v2 migration, always generate and inspect a dry-run plan before applying:
 
